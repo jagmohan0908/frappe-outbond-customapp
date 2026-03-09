@@ -1,0 +1,52 @@
+{
+ "actions": [],
+ "creation": "2025-03-06 00:00:00.000000",
+ "doctype": "DocType",
+ "document_type": "Setup",
+ "engine": "InnoDB",
+ "field_order": [
+  "api_key",
+  "webhook_secret",
+  "webhook_url"
+ ],
+ "fields": [
+  {
+   "fieldname": "api_key",
+   "fieldtype": "Password",
+   "label": "ElevenLabs API Key",
+   "description": "API key from ElevenLabs for outbound calls"
+  },
+  {
+   "fieldname": "webhook_secret",
+   "fieldtype": "Password",
+   "label": "Webhook Secret",
+   "description": "Optional. If set, ElevenLabs must send this in header X-Webhook-Secret (or Authorization: Bearer <secret>)"
+  },
+  {
+   "fieldname": "webhook_url",
+   "fieldtype": "Data",
+   "label": "Webhook Callback URL",
+   "read_only": 1,
+   "description": "Configure this URL in ElevenLabs as the callback webhook: /api/method/ai_call_center.api.elevenlabs_callback"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-03-06 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Call Center",
+ "name": "AI Call Center Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
